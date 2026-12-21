@@ -266,9 +266,10 @@ The configuration in `pyproject.toml` enables coverage reporting.
 
 ## Documentation
 
-The public functions contain NumPy-style docstrings. If Sphinx documentation
-is configured in `docs/source`, API pages and HTML documentation can be
-generated from the project root:
+The API documentation is generated automatically from the NumPy-style
+docstrings using Sphinx. It includes the public package modules.
+
+From the project root, generate the API pages and build the HTML documentation:
 
 ```powershell
 sphinx-apidoc --force --separate --module-first `
@@ -276,6 +277,12 @@ sphinx-apidoc --force --separate --module-first `
     mutation_model
 
 python -m sphinx -b html docs/source docs/build/html
+```
+
+Open the generated documentation with:
+
+```powershell
+Start-Process docs/build/html/index.html
 ```
 
 ## Citation
