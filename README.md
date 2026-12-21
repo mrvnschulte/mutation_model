@@ -44,7 +44,7 @@ The example and analysis scripts additionally use:
 - Pandas
 - `numerical_simulation_of_shsvd`
 
-The numerical simulation package provides the solvers used in the examples. It must be installed separately if it is not included in your project dependencies.
+The numerical simulation package provides the solvers used in the examples.
 
 ## Model Description
 
