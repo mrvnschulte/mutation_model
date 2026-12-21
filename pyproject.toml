@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mutation_model"
+version = "1.0"
+description = "Model for introducing mutations into the cross-immunity model"
+readme = "README.md"
+license = {text = "BSD-3-Clause"}
+classifiers = [
+    "License :: OSI Approved :: BSD License",
+]
+authors = [
+    {name = "Marvin Schulte", email = "marvin.schulte@itwm.fraunhofer.de"}
+]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.21.0",
+    "scipy>=1.7.0",
+    "cross_immunity_model @ git+https://github.com/mrvnschulte/cross_immunity_model.git@v1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov",
+    "sphinx",
+]
+analysis = [
+    "matplotlib",
+    "pandas",
+    "numerical_simulation_of_shsvd @ git+https://github.com/mrvnschulte/numerical_simulation_of_shsvd.git@v1.0",
+]
+
+
+[tool.setuptools.packages.find]
+include = ["mutation_model*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --cov=mutation_model --cov-report=term-missing"

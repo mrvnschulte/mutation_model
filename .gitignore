@@ -1,0 +1,7 @@
+internal/
+*.egg-info
+.pytest_cache/
+build/
+plots/*
+__pycache__/
+data/optimal_vaccination_mu_v.csv
