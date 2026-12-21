@@ -209,8 +209,6 @@ The equation is solved on the fixed interval `[0, 0.99]`; the solver raises an e
 
 ## Example Scripts
 
-## Example Scripts
-
 - `example_mutation_model.py` — Simulation with a fixed mutation time
 - `final_infections_delayed_mutation.py` — Final infections for different introduction times and cross-immunity values
 - `final_infections_one_stochastic_mutation_analytic.py` — Expected final infections using fixed-delay data and the first-mutation-time density
