@@ -1,3 +1,11 @@
+[![Tests](https://github.com/mrvnschulte/mutation_model/actions/workflows/tests.yml/badge.svg?branch=master)](https://github.com/mrvnschulte/mutation_model/actions/workflows/tests.yml)
+[![codecov](https://codecov.io/gh/mrvnschulte/mutation_model/branch/master/graph/badge.svg)](https://codecov.io/gh/mrvnschulte/mutation_model)
+[![Documentation](https://img.shields.io/badge/documentation-GitHub%20Pages-blue)](https://mrvnschulte.github.io/mutation_model/)
+
+<p align="center">
+  <img src="docs/source/_static/logo.png" alt="Mutation Model logo" width="180">
+</p>
+
 # Mutation Model
 
 A mutation and extinction framework for multi-variant infectious disease models with cross-immunity.
