@@ -212,17 +212,19 @@ The equation is solved on the fixed interval `[0, 0.99]`; the solver raises an e
 
 ## Example Scripts
 
-- `example_mutation_model.py` — Simulation with a fixed mutation time
-- `final_infections_delayed_mutation.py` — Final infections for different introduction times and cross-immunity values
-- `final_infections_one_stochastic_mutation_analytic.py` — Expected final infections using fixed-delay data and the first-mutation-time density
-- `final_infections_one_stochastic_mutation_numeric.py` — Expected final infections with at most one stochastic mutation
-- `final_infections_stochastic_mutations.py` — Expected infections with multiple stochastic mutations
-- `optimal_vaccine_selection.py` — Numerical search for vaccine allocations minimizing expected severe cases
-- `parameter_identification_covid.py` — Sequential parameter fitting to variant-specific COVID-19 data
-- `persistence_cross_immunity_model.py` — Persistence classification for the cross-immunity mutation model
-- `persistence_sir_model.py` — Persistence analysis using independent SIR variants
-- `plot_intensity_first_mutation.py` — First-mutation-time density for an SIR model
-- `sensitivity_analysis_mutation_model.py` — Sensitivity analysis of infectious fractions, reproduction numbers and variant counts
+| Script | Description |
+|--------|-------------|
+| `example_mutation_model.py` | Simulation with a fixed mutation time |
+| `final_infections_delayed_mutation.py` | Final infections for different introduction times and cross-immunity values |
+| `final_infections_one_stochastic_mutation_analytic.py` | Expected final infections using fixed-delay data and the first-mutation-time density |
+| `final_infections_one_stochastic_mutation_numeric.py` | Expected final infections with at most one stochastic mutation |
+| `final_infections_stochastic_mutations.py` | Expected infections with multiple stochastic mutations |
+| `optimal_vaccine_selection.py` | Numerical search for vaccine allocations minimizing expected severe cases |
+| `parameter_identification_covid.py` | Sequential parameter fitting to variant-specific COVID-19 data |
+| `persistence_cross_immunity_model.py` | Persistence classification for the cross-immunity mutation model |
+| `persistence_sir_model.py` | Persistence analysis using independent SIR variants |
+| `plot_intensity_first_mutation.py` | First-mutation-time density for an SIR model |
+| `sensitivity_analysis_mutation_model.py` | Sensitivity analysis of infectious fractions, reproduction numbers and variant counts |
 
 Several scripts load existing results when `recompute=False`. Before running
 them, check their paths, parameters and required input files. Some simulations
@@ -232,30 +234,32 @@ can be computationally expensive.
 
 ### Mutation
 
-- `mutation_probability_function` — Compute the mutation rate from variant-specific infectious fractions
-- `new_variant_transition_function_with_matrices` — Introduce a variant with specified parameters
-- `new_variant_transition_function_fixed_beta_mean` — Introduce a stochastic mutant with transmission rate centered at a fixed mean
+| Function | Description |
+|----------|-------------|
+| `mutation_probability_function` | Compute the mutation rate from variant-specific infectious fractions |
+| `new_variant_transition_function_with_matrices` | Introduce a variant with specified parameters |
+| `new_variant_transition_function_fixed_beta_mean` | Introduce a stochastic mutant with transmission rate centered at a fixed mean |
 
 ### Extinction
 
-- `extinction_function` — Compute the extinction criterion for the least prevalent variant
-- `extinction_transition_function` — Remove the variant with the smallest infectious fraction
-- `extinction_transition_function_least_transmissible` — Remove the variant with the smallest `beta/gamma` ratio
-- `remove_variant` — Remove a selected variant and update the state and solver arguments
+| `extinction_function` | Compute the extinction criterion for the least prevalent variant |
+| `extinction_transition_function` | Remove the variant with the smallest infectious fraction |
+| `extinction_transition_function_least_transmissible` | Remove the variant with the smallest `beta/gamma` ratio |
+| `remove_variant` | Remove a selected variant and update the state and solver arguments |
 
 ### Matrix Construction
 
-- `construct_new_transition_matrix` — Construct the infection transition matrix for the new variant
-- `new_flow_args_with_matrices` — Update model parameters and matrices after introducing a variant
+| `construct_new_transition_matrix` | Construct the infection transition matrix for the new variant |
+| `new_flow_args_with_matrices` | Update model parameters and matrices after introducing a variant |
 
 ### SIR Model and Final Size
 
-- `sir_model` — Compute derivatives for independent SIR variants
-- `total_infectious` — Combine infectious fractions assuming independent infectious statuses
-- `total_infectious_added` — Sum infectious fractions across variants
-- `mutation_probability_sir` — Compute an SIR mutation rate from the summed infectious fractions
-- `final_recovered_equation` — Evaluate the single-wave final-size residual
-- `final_recovered` — Solve the single-wave final-size equation
+| `sir_model` | Compute derivatives for independent SIR variants |
+| `total_infectious` | Combine infectious fractions assuming independent infectious statuses |
+| `total_infectious_added` | Sum infectious fractions across variants |
+| `mutation_probability_sir` | Compute an SIR mutation rate from the summed infectious fractions |
+| `final_recovered_equation` | Evaluate the single-wave final-size residual |
+| `final_recovered` | Solve the single-wave final-size equation |
 
 ## Tests
 
