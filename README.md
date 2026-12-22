@@ -242,6 +242,8 @@ can be computationally expensive.
 
 ### Extinction
 
+| Function | Description |
+|----------|-------------|
 | `extinction_function` | Compute the extinction criterion for the least prevalent variant |
 | `extinction_transition_function` | Remove the variant with the smallest infectious fraction |
 | `extinction_transition_function_least_transmissible` | Remove the variant with the smallest `beta/gamma` ratio |
@@ -249,11 +251,15 @@ can be computationally expensive.
 
 ### Matrix Construction
 
+| Function | Description |
+|----------|-------------|
 | `construct_new_transition_matrix` | Construct the infection transition matrix for the new variant |
 | `new_flow_args_with_matrices` | Update model parameters and matrices after introducing a variant |
 
 ### SIR Model and Final Size
 
+| Function | Description |
+|----------|-------------|
 | `sir_model` | Compute derivatives for independent SIR variants |
 | `total_infectious` | Combine infectious fractions assuming independent infectious statuses |
 | `total_infectious_added` | Sum infectious fractions across variants |
