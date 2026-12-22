@@ -75,12 +75,15 @@ Variant-specific counters count infection events rather than distinct individual
 
 ## Project Structure
 
-- `mutation_model/extinction.py` — extinction criteria and variant removal
-- `mutation_model/matrices.py` — matrix construction and flow-argument updates
-- `mutation_model/mutation_rate.py` — mutation rate for the cross-immunity model
-- `mutation_model/mutation_transition.py` — deterministic and stochastic mutation transitions
-- `mutation_model/single_wave.py` — SIR final-size equation
-- `mutation_model/sir.py` — independent SIR models and infectious-fraction utilities
+```
+mutation_model/
+├── extinction.py             # extinction criteria and variant removal
+├── matrices.py               # matrix construction and flow-argument updates
+├── mutation_rate.py          # mutation rate for the cross-immunity model
+├── mutation_transition.py    # deterministic and stochastic mutation transitions
+├── single_wave.py            # SIR final-size equation
+├── sir.py                    # independent SIR models and infectious-fraction utilities
+```
 
 ## Usage
 
