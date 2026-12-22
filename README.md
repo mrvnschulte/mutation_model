@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25519203.svg)](https://doi.org/10.5281/zenodo.25519203)
 [![Tests](https://github.com/mrvnschulte/mutation_model/actions/workflows/tests.yml/badge.svg?branch=master)](https://github.com/mrvnschulte/mutation_model/actions/workflows/tests.yml)
 [![codecov](https://codecov.io/gh/mrvnschulte/mutation_model/branch/master/graph/badge.svg)](https://codecov.io/gh/mrvnschulte/mutation_model)
 [![Documentation](https://img.shields.io/badge/documentation-GitHub%20Pages-blue)](https://mrvnschulte.github.io/mutation_model/)
@@ -303,6 +304,8 @@ Start-Process docs/build/html/index.html
 If you use this software in your research, please cite:
 
 [Citation will be added upon publication]
+
+Schulte, M. (2026). *Mutation Model: Version 1.0* (Version v1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25519204
 
 ## License
 
