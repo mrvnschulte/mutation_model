@@ -82,7 +82,7 @@ mutation_model/
 ├── mutation_rate.py          # mutation rate for the cross-immunity model
 ├── mutation_transition.py    # deterministic and stochastic mutation transitions
 ├── single_wave.py            # SIR final-size equation
-├── sir.py                    # independent SIR models and infectious-fraction utilities
+└── sir.py                    # independent SIR models and infectious-fraction utilities
 ```
 
 ## Usage
